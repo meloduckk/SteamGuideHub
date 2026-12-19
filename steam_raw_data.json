@@ -1,0 +1,207 @@
+{
+    "response": {
+        "game_count": 24,
+        "games": [
+            {
+                "appid": 105600,
+                "name": "Terraria",
+                "playtime_forever": 1868,
+                "img_icon_url": "858961e95fbf869f136e1770d586e0caefd4cfac",
+                "has_community_visible_stats": true
+            },
+            {
+                "appid": 204360,
+                "name": "Castle Crashers",
+                "playtime_forever": 20,
+                "img_icon_url": "9b7625f9b70f103397fd0416fd92abb583db8659",
+                "has_community_visible_stats": true
+            },
+            {
+                "appid": 239140,
+                "name": "Dying Light",
+                "playtime_forever": 94,
+                "img_icon_url": "d575b4ba3480fe20aaeda8e8f498c3e47033069d",
+                "has_community_visible_stats": true,
+                "content_descriptorids": [
+                    2,
+                    5
+                ]
+            },
+            {
+                "appid": 322330,
+                "name": "Don't Starve Together",
+                "playtime_forever": 3749,
+                "img_icon_url": "a80aa6cff8eebc1cbc18c367d9ab063e1553b0ee"
+            },
+            {
+                "appid": 413150,
+                "name": "Stardew Valley",
+                "playtime_forever": 68,
+                "img_icon_url": "35d1377200084a4034238c05b0c8930451e2fb40",
+                "has_community_visible_stats": true
+            },
+            {
+                "appid": 431960,
+                "name": "Wallpaper Engine",
+                "playtime_2weeks": 1,
+                "playtime_forever": 250,
+                "img_icon_url": "72edaed9d748c6cf7397ffb1c83f0b837b9ebd9d",
+                "has_community_visible_stats": true
+            },
+            {
+                "appid": 477160,
+                "name": "Human Fall Flat",
+                "playtime_forever": 43,
+                "img_icon_url": "15c6f6a4d69633a63ee410b24a2417f16d803b06",
+                "has_community_visible_stats": true
+            },
+            {
+                "appid": 601150,
+                "name": "Devil May Cry 5",
+                "playtime_forever": 349,
+                "img_icon_url": "7ec2f6fb9069c3ae03af7e83610862090cd757bb",
+                "has_community_visible_stats": true,
+                "content_descriptorids": [
+                    1,
+                    2,
+                    5
+                ]
+            },
+            {
+                "appid": 678950,
+                "name": "DRAGON BALL FighterZ",
+                "playtime_forever": 4,
+                "img_icon_url": "ebac40c0f7452dcafd40d0fb0ad52c2ae10639f5",
+                "has_community_visible_stats": true
+            },
+            {
+                "appid": 851850,
+                "name": "DRAGON BALL Z: KAKAROT",
+                "playtime_forever": 647,
+                "img_icon_url": "982ea5a5c1dfbc03258671212a5d4335cc34d908",
+                "has_community_visible_stats": true
+            },
+            {
+                "appid": 992300,
+                "name": "嗜血印 Bloody Spell",
+                "playtime_forever": 232,
+                "img_icon_url": "f1cd20fe2003a32bfe10f2e234a4a3f2cd234134",
+                "has_community_visible_stats": true
+            },
+            {
+                "appid": 1174180,
+                "name": "Red Dead Redemption 2",
+                "playtime_forever": 0,
+                "img_icon_url": "5106abd9c1187a97f23295a0ba9470c94804ec6c",
+                "has_community_visible_stats": true,
+                "content_descriptorids": [
+                    5
+                ]
+            },
+            {
+                "appid": 1206610,
+                "name": "Rubber Bandits",
+                "playtime_forever": 31,
+                "img_icon_url": "0c2e59a55eccd11a9f438cd54d191a6504e27e7a",
+                "has_community_visible_stats": true
+            },
+            {
+                "appid": 1222140,
+                "name": "Detroit: Become Human",
+                "playtime_forever": 692,
+                "img_icon_url": "3d9f5bc971d44398aef740c0d8e79a358be2e800",
+                "has_community_visible_stats": true,
+                "content_descriptorids": [
+                    2,
+                    5
+                ]
+            },
+            {
+                "appid": 1238810,
+                "name": "Battlefield™ V",
+                "playtime_forever": 0,
+                "img_icon_url": "23ded6a957b5ec7525679c2e7bdac90c0653dbc8",
+                "has_community_visible_stats": true,
+                "content_descriptorids": [
+                    2,
+                    5
+                ]
+            },
+            {
+                "appid": 1326470,
+                "name": "Sons Of The Forest",
+                "playtime_2weeks": 153,
+                "playtime_forever": 1303,
+                "img_icon_url": "bd28fe592b339cff5a3eef743f31e3166c984c68",
+                "has_community_visible_stats": true,
+                "content_descriptorids": [
+                    1,
+                    2,
+                    5
+                ]
+            },
+            {
+                "appid": 1483870,
+                "name": "Draw & Guess",
+                "playtime_forever": 375,
+                "img_icon_url": "fa74c29e304534a16965a53e6044853822830811",
+                "has_community_visible_stats": true
+            },
+            {
+                "appid": 2050650,
+                "name": "Resident Evil 4",
+                "playtime_forever": 1058,
+                "img_icon_url": "817358b8013c55831ea10d031ef9c0b151110826",
+                "has_community_visible_stats": true,
+                "content_descriptorids": [
+                    2,
+                    5
+                ]
+            },
+            {
+                "appid": 2331330,
+                "name": "The Bridge Curse 2: The Extrication",
+                "playtime_forever": 382,
+                "img_icon_url": "7c488152b4f336008b37ce82703d203c8b2d3481",
+                "has_community_visible_stats": true,
+                "content_descriptorids": [
+                    2,
+                    5
+                ]
+            },
+            {
+                "appid": 2868840,
+                "name": "Slay the Spire 2",
+                "playtime_2weeks": 560,
+                "playtime_forever": 1428,
+                "img_icon_url": "f92b09dab91f1d1738f72fe0dd9be18dcc2901f9"
+            },
+            {
+                "appid": 3167020,
+                "name": "Escape From Duckov",
+                "playtime_forever": 341,
+                "img_icon_url": "5bb8d31708442a8f3ddbc100d7be7c3fde530d18",
+                "has_community_visible_stats": true
+            },
+            {
+                "appid": 3241660,
+                "name": "R.E.P.O.",
+                "playtime_forever": 86,
+                "img_icon_url": "b8bf4770408fc369e15cebd42e0026a27b67aaa8"
+            },
+            {
+                "appid": 3527290,
+                "name": "PEAK",
+                "playtime_forever": 144,
+                "img_icon_url": "b3a992fd5991bd2f4c956d58e062b0ce2988d6cd",
+                "has_community_visible_stats": true
+            },
+            {
+                "appid": 4704690,
+                "name": "MECCHA CHAMELEON",
+                "playtime_forever": 162,
+                "img_icon_url": "fbef288370f6ae51cb0a5066d7fb13d26147c94a"
+            }
+        ]
+    }
+}

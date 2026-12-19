@@ -1,0 +1,786 @@
+[
+  {
+    "appid": "105600",
+    "name": "Terraria",
+    "playtime_minutes": 1868,
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/105600/header.jpg?t=1792530636",
+    "short_desc": "挖掘，战斗，探索，建造！在这个动感十足的冒险游戏里没有什么是不可能的。四人包依然可用！",
+    "has_schinese": true,
+    "developers": "Re-Logic",
+    "release_date": "2011 年 5 月 16 日",
+    "guides": [
+      {
+        "title": "攻略",
+        "url": "https://www.3dmgame.com/games/terraria/gl/"
+      },
+      {
+        "title": "新手入门全指南",
+        "url": "https://www.3dmgame.com/gl/3606938.html"
+      },
+      {
+        "title": "建筑教程全指南",
+        "url": "https://www.3dmgame.com/gl/3607338.html"
+      },
+      {
+        "title": "单挑机械三王攻略",
+        "url": "https://www.3dmgame.com/gl/3608094.html"
+      },
+      {
+        "title": "机械蠕虫打法攻略",
+        "url": "https://www.3dmgame.com/gl/3669225.html"
+      },
+      {
+        "title": "血月事件全攻略",
+        "url": "https://www.3dmgame.com/gl/3607757.html"
+      },
+      {
+        "title": "兔子王攻略",
+        "url": "https://www.3dmgame.com/gl/3666438.html"
+      },
+      {
+        "title": "世纪之花攻略",
+        "url": "https://www.3dmgame.com/gl/3675636.html"
+      },
+      {
+        "title": "神圣之地攻略",
+        "url": "https://www.3dmgame.com/gl/3609869.html"
+      },
+      {
+        "title": "冰霜之夜事件攻略",
+        "url": "https://www.3dmgame.com/gl/3615239.html"
+      },
+      {
+        "title": "饰品大全",
+        "url": "https://www.3dmgame.com/gl/3607000.html"
+      },
+      {
+        "title": "神装大全",
+        "url": "https://www.3dmgame.com/gl/3606740.html"
+      },
+      {
+        "title": "武器大全",
+        "url": "https://www.3dmgame.com/gl/3606873.html"
+      },
+      {
+        "title": "召唤法杖大全",
+        "url": "https://www.3dmgame.com/gl/3609669.html"
+      },
+      {
+        "title": "坐骑大全",
+        "url": "https://www.3dmgame.com/gl/3609658.html"
+      },
+      {
+        "title": "宠物大全",
+        "url": "https://www.3dmgame.com/gl/3606761.html"
+      },
+      {
+        "title": "房子设计图大全",
+        "url": "https://www.3dmgame.com/gl/3607233.html"
+      },
+      {
+        "title": "Buff大全",
+        "url": "https://www.3dmgame.com/gl/3606855.html"
+      },
+      {
+        "title": "钓鱼攻略大全",
+        "url": "https://www.3dmgame.com/gl/3607598.html"
+      },
+      {
+        "title": "工具大全",
+        "url": "https://www.3dmgame.com/gl/3607283.html"
+      },
+      {
+        "title": "植物种植全指南",
+        "url": "https://www.3dmgame.com/gl/3607351.html"
+      },
+      {
+        "title": "优质钓鱼线",
+        "url": "https://www.3dmgame.com/gl/3897512.html"
+      },
+      {
+        "title": "复仇者徽章（困难）",
+        "url": "https://www.3dmgame.com/gl/3897207.html"
+      },
+      {
+        "title": "毁灭者徽章（困难）",
+        "url": "https://www.3dmgame.com/gl/3897191.html"
+      },
+      {
+        "title": "遊俠徽章（困难）",
+        "url": "https://www.3dmgame.com/gl/3897146.html"
+      },
+      {
+        "title": "天界徽章（困难）",
+        "url": "https://www.3dmgame.com/gl/3897059.html"
+      },
+      {
+        "title": "召唤师徽章",
+        "url": "https://www.3dmgame.com/gl/3896891.html"
+      },
+      {
+        "title": "回忆药水",
+        "url": "https://www.3dmgame.com/gl/3897605.html"
+      },
+      {
+        "title": "返回药水",
+        "url": "https://www.3dmgame.com/gl/3897590.html"
+      },
+      {
+        "title": "分线盒",
+        "url": "https://www.3dmgame.com/gl/3902641.html"
+      },
+      {
+        "title": "纪念章",
+        "url": "https://www.3dmgame.com/gl/3901800.html"
+      },
+      {
+        "title": "白线",
+        "url": "https://www.3dmgame.com/gl/3900873.html"
+      },
+      {
+        "title": "紫线",
+        "url": "https://www.3dmgame.com/gl/3900872.html"
+      },
+      {
+        "title": "绿线",
+        "url": "https://www.3dmgame.com/gl/3900871.html"
+      },
+      {
+        "title": "粉线",
+        "url": "https://www.3dmgame.com/gl/3900870.html"
+      },
+      {
+        "title": "黑线（困难）",
+        "url": "https://www.3dmgame.com/gl/3900869.html"
+      },
+      {
+        "title": "回声块",
+        "url": "https://www.3dmgame.com/gl/3901643.html"
+      },
+      {
+        "title": "高温射线枪（困难）",
+        "url": "https://www.3dmgame.com/gl/3896172.html"
+      },
+      {
+        "title": "冰雪回旋镖",
+        "url": "https://www.3dmgame.com/gl/3895340.html"
+      },
+      {
+        "title": "烈焰回旋镖",
+        "url": "https://www.3dmgame.com/gl/3895337.html"
+      },
+      {
+        "title": "蘑菇回旋镖",
+        "url": "https://www.3dmgame.com/gl/3895312.html"
+      },
+      {
+        "title": "木制回旋镖",
+        "url": "https://www.3dmgame.com/gl/3895305.html"
+      },
+      {
+        "title": "泰拉瑞亚合成表大全 泰拉瑞亚全物品合成表一览",
+        "url": "https://www.3dmgame.com/gl/3606914.html"
+      },
+      {
+        "title": "《泰拉瑞亚》图文上手指南 物品合成列表 1.4新增内容",
+        "url": "https://www.3dmgame.com/gl/3808866.html"
+      },
+      {
+        "title": "原创攻略",
+        "url": "https://www.3dmgame.com/gl/"
+      }
+    ],
+    "guide_zone_url": "https://www.3dmgame.com/games/terraria/"
+  },
+  {
+    "appid": "204360",
+    "name": "Castle Crashers",
+    "playtime_minutes": 20,
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/204360/header.jpg?t=1764096331",
+    "short_desc": "Hack, slash, and smash your way to victory in this award winning 2D arcade adventure from The Behemoth!",
+    "has_schinese": true,
+    "developers": "The Behemoth",
+    "release_date": "2012 年 9 月 26 日",
+    "guides": [],
+    "guide_zone_url": ""
+  },
+  {
+    "appid": "239140",
+    "name": "Dying Light",
+    "playtime_minutes": 94,
+    "header_image": "",
+    "short_desc": "",
+    "has_schinese": false,
+    "developers": "",
+    "release_date": "",
+    "guides": [],
+    "guide_zone_url": ""
+  },
+  {
+    "appid": "322330",
+    "name": "Don't Starve Together",
+    "playtime_minutes": 3749,
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/322330/14cb0afed8c848ef9f62097a2771f0efbe4c7462/header_alt_assets_48_schinese.jpg?t=1797535746",
+    "short_desc": "在绝不妥协的荒野生存游戏《饥荒》的多人联机版中一起战斗、耕种、建设和探索吧。",
+    "has_schinese": true,
+    "developers": "Klei Entertainment",
+    "release_date": "2016 年 4 月 21 日",
+    "guides": [
+      {
+        "title": "攻略",
+        "url": "https://www.3dmgame.com/games/dontstarvet/gl/"
+      },
+      {
+        "title": "熔炉地图通关攻略",
+        "url": "https://www.3dmgame.com/gl/3699557.html"
+      },
+      {
+        "title": "饥荒联机版全BOSS各种打法攻略 饥荒全BOSS怎么打",
+        "url": "https://www.3dmgame.com/gl/3693224.html"
+      },
+      {
+        "title": "饥荒联机版全人物介绍 饥荒联机人物属性分析大全",
+        "url": "https://www.3dmgame.com/gl/3600962.html"
+      },
+      {
+        "title": "饥荒联机版代码大全 饥荒联机版代码使用方法",
+        "url": "https://www.3dmgame.com/gl/3624842.html"
+      },
+      {
+        "title": "饥荒：联机版刷物品方法 饥荒联机版代码大全",
+        "url": "https://www.3dmgame.com/gl/3605034.html"
+      },
+      {
+        "title": "原创攻略",
+        "url": "https://www.3dmgame.com/gl/"
+      }
+    ],
+    "guide_zone_url": "https://www.3dmgame.com/games/dontstarvet/"
+  },
+  {
+    "appid": "413150",
+    "name": "Stardew Valley",
+    "playtime_minutes": 68,
+    "header_image": "",
+    "short_desc": "",
+    "has_schinese": false,
+    "developers": "",
+    "release_date": "",
+    "guides": [],
+    "guide_zone_url": ""
+  },
+  {
+    "appid": "431960",
+    "name": "Wallpaper Engine",
+    "playtime_minutes": 250,
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/431960/header_schinese.jpg?t=1796771493",
+    "short_desc": "您可以在桌面上使用令人惊艳的动态壁纸。将您自己的图片制成动画以创建新壁纸，或导入视频/网站并在 Steam 创意工坊上分享！",
+    "has_schinese": true,
+    "developers": "Wallpaper Engine Team",
+    "release_date": "2018 年 11 月 16 日",
+    "guides": [],
+    "guide_zone_url": ""
+  },
+  {
+    "appid": "477160",
+    "name": "Human Fall Flat",
+    "playtime_minutes": 43,
+    "header_image": "",
+    "short_desc": "",
+    "has_schinese": false,
+    "developers": "",
+    "release_date": "",
+    "guides": [
+      {
+        "title": "攻略",
+        "url": "https://www.3dmgame.com/games/rlybtd2/gl/"
+      },
+      {
+        "title": "原创攻略",
+        "url": "https://www.3dmgame.com/gl/"
+      }
+    ],
+    "guide_zone_url": "https://www.3dmgame.com/games/rlybtd2/"
+  },
+  {
+    "appid": "601150",
+    "name": "Devil May Cry 5",
+    "playtime_minutes": 349,
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/601150/header.jpg?t=1790215341",
+    "short_desc": "最强的恶魔猎人强势回归！动作游戏迷翘首以待，传说中的Stylish Action《Devil May Cry》终于復活！",
+    "has_schinese": true,
+    "developers": "CAPCOM Co., Ltd.",
+    "release_date": "2019 年 3 月 7 日",
+    "guides": [
+      {
+        "title": "攻略",
+        "url": "https://www.3dmgame.com/games/dmc5/gl/"
+      },
+      {
+        "title": "刷分技巧指南",
+        "url": "https://www.3dmgame.com/gl/3764335.html"
+      },
+      {
+        "title": "隐藏任务12",
+        "url": "https://www.3dmgame.com/gl/3795258.html"
+      },
+      {
+        "title": "隐藏任务3",
+        "url": "https://www.3dmgame.com/gl/3795240.html"
+      },
+      {
+        "title": "隐藏任务4",
+        "url": "https://www.3dmgame.com/gl/3795245.html"
+      },
+      {
+        "title": "隐藏任务5",
+        "url": "https://www.3dmgame.com/gl/3795247.html"
+      },
+      {
+        "title": "隐藏任务6",
+        "url": "https://www.3dmgame.com/gl/3795248.html"
+      },
+      {
+        "title": "隐藏任务7",
+        "url": "https://www.3dmgame.com/gl/3795250.html"
+      },
+      {
+        "title": "隐藏任务8",
+        "url": "https://www.3dmgame.com/gl/3795253.html"
+      },
+      {
+        "title": "隐藏任务9",
+        "url": "https://www.3dmgame.com/gl/3795254.html"
+      },
+      {
+        "title": "隐藏任务10",
+        "url": "https://www.3dmgame.com/gl/3795256.html"
+      },
+      {
+        "title": "隐藏任务11",
+        "url": "https://www.3dmgame.com/gl/3795257.html"
+      },
+      {
+        "title": "隐藏任务2",
+        "url": "https://www.3dmgame.com/gl/3795239.html"
+      },
+      {
+        "title": "隐藏任务1",
+        "url": "https://www.3dmgame.com/gl/3795237.html"
+      },
+      {
+        "title": "《鬼泣5》 图文攻略 全关卡剧情流程全boss打法+全魔魂收集全隐秘关卡攻略",
+        "url": "https://www.3dmgame.com/gl/3761594.html"
+      },
+      {
+        "title": "《鬼泣5》 图文全收集攻略 魔魂碎片+结晶+武器全收集攻略",
+        "url": "https://www.3dmgame.com/gl/3761600.html"
+      },
+      {
+        "title": "原创攻略",
+        "url": "https://www.3dmgame.com/gl/"
+      }
+    ],
+    "guide_zone_url": "https://www.3dmgame.com/games/dmc5/"
+  },
+  {
+    "appid": "678950",
+    "name": "DRAGON BALL FighterZ",
+    "playtime_minutes": 4,
+    "header_image": "",
+    "short_desc": "",
+    "has_schinese": false,
+    "developers": "",
+    "release_date": "",
+    "guides": [],
+    "guide_zone_url": ""
+  },
+  {
+    "appid": "851850",
+    "name": "DRAGON BALL Z: KAKAROT",
+    "playtime_minutes": 647,
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/851850/header.jpg?t=1769139697",
+    "short_desc": "《七龙珠Z 卡卡洛特》里可体验到悟空及其他Z战士的故事！除了史诗级的对战外，在七龙珠Z世界里亦可以与悟空、悟饭及贝吉达等等角色进行打斗、钓鱼、用餐及训练。",
+    "has_schinese": true,
+    "developers": "CyberConnect2 Co. Ltd.",
+    "release_date": "2020 年 1 月 16 日",
+    "guides": [],
+    "guide_zone_url": ""
+  },
+  {
+    "appid": "992300",
+    "name": "嗜血印 Bloody Spell",
+    "playtime_minutes": 232,
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/992300/header_schinese.jpg?t=1793587797",
+    "short_desc": "《嗜血印》是一款武侠动作类角色扮演游戏，玩法上以核心向战斗为主体，并融合了众多战斗元素及系统与一身。如果你是一名追求热血、勇于挑战极限的玩家，《嗜血印》绝对能激发你的肾上腺素，带给你淋漓尽致的战斗体验。",
+    "has_schinese": true,
+    "developers": "艺龙游戏",
+    "release_date": "2022 年 1 月 26 日",
+    "guides": [],
+    "guide_zone_url": ""
+  },
+  {
+    "appid": "1174180",
+    "name": "Red Dead Redemption 2",
+    "playtime_minutes": 0,
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/header.jpg?t=1759502961",
+    "short_desc": "亚瑟·摩根和范德林德帮众是一群逃亡在外的亡命之徒。联邦侦探和赏金猎人在他们的身后穷追不舍，亚瑟一行人必须在广袤蛮荒的腹地上四处劫掠、挣扎求生。",
+    "has_schinese": true,
+    "developers": "Rockstar Games",
+    "release_date": "2019 年 12 月 5 日",
+    "guides": [],
+    "guide_zone_url": ""
+  },
+  {
+    "appid": "1206610",
+    "name": "Rubber Bandits",
+    "playtime_minutes": 31,
+    "header_image": "",
+    "short_desc": "",
+    "has_schinese": false,
+    "developers": "",
+    "release_date": "",
+    "guides": [],
+    "guide_zone_url": ""
+  },
+  {
+    "appid": "1222140",
+    "name": "Detroit: Become Human",
+    "playtime_minutes": 692,
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222140/header_schinese.jpg?t=1667468479",
+    "short_desc": "在《底特律：化身为人》中，人类和机器人的命运都将掌握在您的手中，您将走进一个不远的未来，一个机器人具有比人类更高智慧的时代。您将体验到史上最为复杂的分支故事——您所作出的每个选择都将影响游戏的结局。",
+    "has_schinese": true,
+    "developers": "Quantic Dream",
+    "release_date": "2020 年 6 月 18 日",
+    "guides": [],
+    "guide_zone_url": ""
+  },
+  {
+    "appid": "1238810",
+    "name": "Battlefield™ V",
+    "playtime_minutes": 0,
+    "header_image": "",
+    "short_desc": "",
+    "has_schinese": false,
+    "developers": "",
+    "release_date": "",
+    "guides": [],
+    "guide_zone_url": ""
+  },
+  {
+    "appid": "1326470",
+    "name": "Sons Of The Forest",
+    "playtime_minutes": 1303,
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1326470/header.jpg?t=1708624856",
+    "short_desc": "你被派到了一座孤岛上，寻找一位失踪的亿万富翁，结果却发现自己深陷被食人生物占领的炼狱之地。你需要制作工具和武器、建造房屋，倾尽全力生存下去，无论独自一人还是与朋友一起——一切尽在这款新推出的开放世界恐怖生存模拟游戏中。",
+    "has_schinese": true,
+    "developers": "Endnight Games Ltd",
+    "release_date": "2024 年 2 月 22 日",
+    "guides": [
+      {
+        "title": "攻略",
+        "url": "https://www.3dmgame.com/games/sotf/gl/"
+      },
+      {
+        "title": "全收集地图及NPC",
+        "url": "https://www.3dmgame.com/gl/3874645.html"
+      },
+      {
+        "title": "流程要点及重要道具",
+        "url": "https://www.3dmgame.com/gl/3874206.html"
+      },
+      {
+        "title": "原创攻略",
+        "url": "https://www.3dmgame.com/gl/"
+      }
+    ],
+    "guide_zone_url": "https://www.3dmgame.com/games/sotf/"
+  },
+  {
+    "appid": "1483870",
+    "name": "Draw & Guess",
+    "playtime_minutes": 375,
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1483870/6b1d49c6152f3b9eeaa3c59b39202c9382e6fd90/header.jpg?t=1797099773",
+    "short_desc": "这是一款绘画和猜画的在线派对游戏，最多可以 16 人一起玩，有多种游戏模式。拿出您最棒（最差也行）的绘画和猜测本领！",
+    "has_schinese": true,
+    "developers": "Acureus",
+    "release_date": "2021 年 3 月 12 日",
+    "guides": [],
+    "guide_zone_url": ""
+  },
+  {
+    "appid": "2050650",
+    "name": "Resident Evil 4",
+    "playtime_minutes": 1058,
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2050650/header.jpg?t=1772502922",
+    "short_desc": "成功逃脱并战胜死亡的快感。 前所未有的生化灾难“浣熊市事件”六年后...... 成为特务的里昂·斯科特·肯尼迪被派去营救被绑架的总统千金。 里昂踏进被“疯狂”支配之地，他的结局会是…… 一场生与死、恐怖与感情瞬间交错的严酷营救剧即将揭开帷幕。 透过直观的操作和最新的画面，以及再构成的故事重生为全新的生存恐怖体验。",
+    "has_schinese": true,
+    "developers": "CAPCOM Co., Ltd.",
+    "release_date": "2023 年 3 月 23 日",
+    "guides": [
+      {
+        "title": "攻略",
+        "url": "https://www.3dmgame.com/games/re4r/gl/"
+      },
+      {
+        "title": "上手指南",
+        "url": "https://www.3dmgame.com/gl/3877555.html"
+      },
+      {
+        "title": "全支线全收集全成就",
+        "url": "https://www.3dmgame.com/gl/3923859.html"
+      },
+      {
+        "title": "逆命殊途全流程视频",
+        "url": "https://www.3dmgame.com/gl/3918108.html"
+      },
+      {
+        "title": "全难点谜题解法攻略",
+        "url": "https://www.3dmgame.com/gl/3882017.html"
+      },
+      {
+        "title": "白金全成就达成攻略",
+        "url": "https://www.3dmgame.com/gl/3878418.html"
+      },
+      {
+        "title": "任务完成S+",
+        "url": "https://www.3dmgame.com/gl/3905313.html"
+      },
+      {
+        "title": "第一个发条人偶",
+        "url": "https://www.3dmgame.com/gl/3905109.html"
+      },
+      {
+        "title": "第二个发条人偶",
+        "url": "https://www.3dmgame.com/gl/3905111.html"
+      },
+      {
+        "title": "第三个发条人偶",
+        "url": "https://www.3dmgame.com/gl/3905112.html"
+      },
+      {
+        "title": "第四个发条人偶",
+        "url": "https://www.3dmgame.com/gl/3905113.html"
+      },
+      {
+        "title": "第五个发条人偶",
+        "url": "https://www.3dmgame.com/gl/3905114.html"
+      },
+      {
+        "title": "第六个发条人偶",
+        "url": "https://www.3dmgame.com/gl/3905115.html"
+      },
+      {
+        "title": "第七个发条人偶",
+        "url": "https://www.3dmgame.com/gl/3905117.html"
+      },
+      {
+        "title": "第八个发条人偶",
+        "url": "https://www.3dmgame.com/gl/3905120.html"
+      },
+      {
+        "title": "第九个发条人偶",
+        "url": "https://www.3dmgame.com/gl/3905122.html"
+      },
+      {
+        "title": "第十个发条人偶",
+        "url": "https://www.3dmgame.com/gl/3905124.html"
+      },
+      {
+        "title": "第十一个发条人偶",
+        "url": "https://www.3dmgame.com/gl/3905126.html"
+      },
+      {
+        "title": "第十二个发条人偶",
+        "url": "https://www.3dmgame.com/gl/3905128.html"
+      },
+      {
+        "title": "第十三个发条人偶",
+        "url": "https://www.3dmgame.com/gl/3905129.html"
+      },
+      {
+        "title": "第十四个发条人偶",
+        "url": "https://www.3dmgame.com/gl/3905130.html"
+      },
+      {
+        "title": "第十五个发条人偶",
+        "url": "https://www.3dmgame.com/gl/3905131.html"
+      },
+      {
+        "title": "第十六个发条人偶",
+        "url": "https://www.3dmgame.com/gl/3905134.html"
+      },
+      {
+        "title": "第一章的宝藏",
+        "url": "https://www.3dmgame.com/gl/3905071.html"
+      },
+      {
+        "title": "第二章的宝藏",
+        "url": "https://www.3dmgame.com/gl/3905072.html"
+      },
+      {
+        "title": "第三章的宝藏",
+        "url": "https://www.3dmgame.com/gl/3905074.html"
+      },
+      {
+        "title": "第四章的宝藏",
+        "url": "https://www.3dmgame.com/gl/3905076.html"
+      },
+      {
+        "title": "第五章的宝藏",
+        "url": "https://www.3dmgame.com/gl/3905078.html"
+      },
+      {
+        "title": "第六章的宝藏",
+        "url": "https://www.3dmgame.com/gl/3905082.html"
+      },
+      {
+        "title": "第七章的宝藏",
+        "url": "https://www.3dmgame.com/gl/3905088.html"
+      },
+      {
+        "title": "第八章的宝藏",
+        "url": "https://www.3dmgame.com/gl/3905089.html"
+      },
+      {
+        "title": "第九章的宝藏",
+        "url": "https://www.3dmgame.com/gl/3905091.html"
+      },
+      {
+        "title": "第十章的宝藏",
+        "url": "https://www.3dmgame.com/gl/3905092.html"
+      },
+      {
+        "title": "第十一章的宝藏",
+        "url": "https://www.3dmgame.com/gl/3905094.html"
+      },
+      {
+        "title": "第十二章的宝藏",
+        "url": "https://www.3dmgame.com/gl/3905096.html"
+      },
+      {
+        "title": "第十三章的宝藏",
+        "url": "https://www.3dmgame.com/gl/3905099.html"
+      },
+      {
+        "title": "第十四章的宝藏",
+        "url": "https://www.3dmgame.com/gl/3905101.html"
+      },
+      {
+        "title": "第十五章的宝藏",
+        "url": "https://www.3dmgame.com/gl/3905102.html"
+      },
+      {
+        "title": "第十六章的宝藏",
+        "url": "https://www.3dmgame.com/gl/3905104.html"
+      },
+      {
+        "title": "《生化危机4：重制版》图文全剧情流程攻略 全支线任务全收集攻略",
+        "url": "https://www.3dmgame.com/gl/3878436.html"
+      },
+      {
+        "title": "原创攻略",
+        "url": "https://www.3dmgame.com/gl/"
+      }
+    ],
+    "guide_zone_url": "https://www.3dmgame.com/games/re4r/"
+  },
+  {
+    "appid": "2331330",
+    "name": "The Bridge Curse 2: The Extrication",
+    "playtime_minutes": 382,
+    "header_image": "",
+    "short_desc": "",
+    "has_schinese": false,
+    "developers": "",
+    "release_date": "",
+    "guides": [],
+    "guide_zone_url": ""
+  },
+  {
+    "appid": "2868840",
+    "name": "Slay the Spire 2",
+    "playtime_minutes": 1428,
+    "header_image": "",
+    "short_desc": "",
+    "has_schinese": false,
+    "developers": "",
+    "release_date": "",
+    "guides": [],
+    "guide_zone_url": ""
+  },
+  {
+    "appid": "3167020",
+    "name": "Escape From Duckov",
+    "playtime_minutes": 341,
+    "header_image": "",
+    "short_desc": "",
+    "has_schinese": false,
+    "developers": "",
+    "release_date": "",
+    "guides": [],
+    "guide_zone_url": ""
+  },
+  {
+    "appid": "3241660",
+    "name": "R.E.P.O.",
+    "playtime_minutes": 86,
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3241660/62177765c05399116f0453fe1177b00ceed698c4/header_alt_assets_3.jpg?t=1796910897",
+    "short_desc": "An online co-op horror game with up to 6 players. Locate valuable, fully physics-based objects and handle them with care as you retrieve and extract to satisfy your creator's desires.",
+    "has_schinese": true,
+    "developers": "semiwork",
+    "release_date": "2025 年 2 月 26 日",
+    "guides": [
+      {
+        "title": "攻略",
+        "url": "https://www.3dmgame.com/games/repo/gl/"
+      },
+      {
+        "title": "《R.E.P.O.》无人机图鉴及使用攻略分享",
+        "url": "https://www.3dmgame.com/gl/3965867.html"
+      },
+      {
+        "title": "《R.E.P.O.》回收物作用介绍",
+        "url": "https://www.3dmgame.com/gl/3965856.html"
+      },
+      {
+        "title": "原创攻略",
+        "url": "https://www.3dmgame.com/gl/"
+      }
+    ],
+    "guide_zone_url": "https://www.3dmgame.com/games/repo/"
+  },
+  {
+    "appid": "3527290",
+    "name": "PEAK",
+    "playtime_minutes": 144,
+    "header_image": "",
+    "short_desc": "",
+    "has_schinese": false,
+    "developers": "",
+    "release_date": "",
+    "guides": [
+      {
+        "title": "攻略",
+        "url": "https://www.3dmgame.com/games/shadowspeak/gl/"
+      },
+      {
+        "title": "原创攻略",
+        "url": "https://www.3dmgame.com/gl/"
+      }
+    ],
+    "guide_zone_url": "https://www.3dmgame.com/games/shadowspeak/"
+  },
+  {
+    "appid": "4704690",
+    "name": "MECCHA CHAMELEON",
+    "playtime_minutes": 162,
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4704690/163e2a742e5fb8e1f5d1e3a890da98f04ab809d4/header.jpg?t=1789464996",
+    "short_desc": "把自己涂满颜色，融入背景吧！《Meccha Chameleon》是一款全新感觉的捉迷藏游戏，玩家需要在自己纯白的身体上绘图以拟态成关卡中的样子。躲藏地点、姿势，以及最重要的“画功”是生存的关键。用连变色龙都自愧不如的技术欺骗追捕者的眼睛，在时限内逃出生天吧！您还可以轻松享受随机匹配或观众参与型直播。",
+    "has_schinese": true,
+    "developers": "lemorion_1224",
+    "release_date": "2026 年 6 月 9 日",
+    "guides": [],
+    "guide_zone_url": ""
+  }
+]
